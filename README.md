@@ -1,4 +1,4 @@
-# One Instant Noodle Pack, One Genius Upgrade
+# instant-noodle-upgrade-20261209
 
 A single-sentence entry for the make.fun bounty
 [One Instant Noodle Pack, One Genius Upgrade](https://make.fun/bounty/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993).
